@@ -240,7 +240,7 @@ extend_exclude = ["extras"]
 
 [tool.deptry.per_rule_ignores]
 DEP001 = ["netCDF4"]
-DEP002 = ["cf-xarray"]
+DEP002 = ["cf-xarray", "pyarrow"]
 DEP003 = ["netCDF4"]
 DEP004 = ["pooch"]
 
