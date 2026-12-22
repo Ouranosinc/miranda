@@ -20,6 +20,7 @@ dependencies:
   - numpy >=2.2.0
   - packaging >=24.0
   - pandas >=2.2.0
+  - pyarrow >=15.0
   - pyessv
   - pyproj
   - pyyaml >=6.0.1
@@ -29,7 +30,7 @@ dependencies:
   - schema >=0.7.7
   - shapely >=2.0
   - xarray >=2024.11.0
-  - xclim >=1.0.0
+  - xclim >=1.0.2
   - xesmf
   - zarr
   # Dev tools and testing
