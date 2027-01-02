@@ -369,8 +369,7 @@ def _is_within_directory(directory: str | os.PathLike, target: str | os.PathLike
     abs_directory = Path(directory).resolve()
     abs_target = Path(target).resolve()
 
-    prefix = os.path.commonprefix([abs_directory, abs_target])
-    return prefix == abs_directory
+    return abs_target.is_relative_to(abs_directory)
 
 
 def safe_extract(
